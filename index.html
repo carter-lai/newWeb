@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧家庭電器儀表板</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+</head>
+<body>
+    <header>
+        <h1>智慧家庭電器儀表板</h1>
+    </header>
+    <main>
+        <section id="dashboard">
+            <div id="devices">
+                <!-- 家電狀態區塊 -->
+            </div>
+            <div id="electricity">
+                <button id="toggleUsage">切換用電量</button>
+                <div id="usageChart"></div>
+            </div>
+            <div id="peakUsage">
+                <h2>一天中最高用電時段</h2>
+                <p id="peakTime">--:--</p>
+            </div>
+            <div id="highestDevice">
+                <h2>目前耗電量最高的家電</h2>
+                <p id="highestDeviceName">--</p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
